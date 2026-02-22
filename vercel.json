@@ -1,0 +1,5 @@
+{
+  "buildCommand": "flutter build web --release --no-wasm-dry-run",
+  "outputDirectory": "build/web",
+  "framework": null
+}
